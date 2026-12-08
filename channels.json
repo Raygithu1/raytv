@@ -10,10 +10,11 @@
   "channels": [
     {
       "number": "3187",
-      "name": "HBO HD",
+      "name": "HBO Canada",
       "color": "#0b0b0f",
-      "xmltv_ids": [
-        "HBO.us"
+      "xmltv_ids": [],
+      "epg_pw_ids": [
+        470851
       ]
     },
     {
